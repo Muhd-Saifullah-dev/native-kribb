@@ -1,0 +1,48 @@
+{
+  "expo": {
+    "name": "expo-tutorial",
+    "slug": "expo-tutorial",
+    "version": "1.0.0",
+
+    "icon": "./assets/images/kribb.png",
+    "scheme": "expotutorial",
+    "userInterfaceStyle": "automatic",
+    "newArchEnabled": false,
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.anonymous.expotutorial"
+    },
+    "android": {
+      "icon": "./assets/images/kribb.png",
+      "edgeToEdgeEnabled": true,
+      "predictiveBackGestureEnabled": false,
+      "package": "com.anonymous.expotutorial"
+    },
+    "web": {
+      "output": "static",
+      "favicon": "./assets/images/favicon.png"
+    },
+    "plugins": [
+      "expo-router",
+      [
+        "expo-splash-screen",
+        {
+          "image": "./assets/images/kribb.png",
+          "imageWidth":10,
+          "resizeMode": "contain",
+          "backgroundColor": "#ffffff",
+          "dark": {
+            "image": "./assets/images/kribb.png",
+            "backgroundColor": "#000000"
+          }
+        }
+      ],
+      "@clerk/expo",
+      "expo-secure-store"
+    ],
+    "experiments": {
+      "typedRoutes": true,
+      "reactCompiler": true
+    }
+  }
+}
