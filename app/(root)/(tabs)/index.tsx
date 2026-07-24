@@ -7,6 +7,7 @@ import { Property } from "@/types";
 import { supabaseClient } from "@/lib/supabase";
 import { Ionicons } from "@expo/vector-icons";
 import FeaturedCard from "@/components/FeaturedCard";
+import PropertyCard from "@/components/PropertyCard";
 
 export default function HomeScreen() {
   const { user } = useUser();
@@ -128,7 +129,7 @@ export default function HomeScreen() {
         }
         renderItem={({ item }) => (
           <View className="px-5">
-            <Text>{item.title}</Text>
+            <PropertyCard property={item}/>
           </View>
         )}
         ListEmptyComponent={
