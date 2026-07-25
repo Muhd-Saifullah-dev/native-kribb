@@ -7,7 +7,7 @@ import { formatPrice } from "@/lib/utils";
 
 export default function FeaturedCard({ property }: { property: Property }) {
   const router = useRouter();
-  console.log("router",router)
+  console.log("property id",property.id)
   return (
     <TouchableOpacity
       className="w-72 mr-2 rounded-3xl overflow-hidden bg-white mb-2"
@@ -20,7 +20,7 @@ export default function FeaturedCard({ property }: { property: Property }) {
         elevation: 4,
         opacity: property.is_sold ? 0.5 : 1,
       }}
-
+      
       onPress={()=>router.push(`/(root)/property/${property.id}`)}
     >
       <Image
